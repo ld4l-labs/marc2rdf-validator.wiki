@@ -5,13 +5,12 @@ Validation should always occur as close to the thing being validated as possible
 * converter code:  
   * test code should live in the same repository as the converter code. Includes
     * unit tests for "methods" in the code
-    * integration tests for MARC snippets being run through the converter
-    * integration tests for full MARC records being run through the converter.
+    * "integration tests" for 
+      * MARC snippets being run through the converter
+      * full MARC records being run through the converter.
 
-
-### Converter Code correctness
-
-The appropriate place for automated tests of converter code correctness is ... 
+* RDF being manually created:
+  * validation during creation and/or before save in creation tool (e.g. editor)
 
 ## Existing Validator Code
 
@@ -28,4 +27,19 @@ Has hookups for these converters, but others could be added:
   * (https://github.com/ld4l-labs/bib2lod)
 * Bibframe1:
   * Library of Congress marc2bibframe converter (https://github.com/lcnetdev/marc2bibframe)
+
+## Additional Possibilities
+
+* Profile a graph
+  * what ontologies are in play?
+    * what versions of the ontologies?
+  * can we detect if graph is syntactically valid to its ontologies? where/how it is not?
+  * leverage existing tools, such as the 4 implementations of ShEx http://shexspec.github.io/shexTest/reports/#test-manifests
+
+* See and inspect RDF
+  * graph visualization
+  * highlight particular parts
+  * leverage existing tools to implement this
+
+* possibly aid Cornell with Integration / Functional / Acceptance tests the https://github.com/ld4l-labs/bib2lod
 

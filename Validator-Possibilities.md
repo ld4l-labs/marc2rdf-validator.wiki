@@ -30,16 +30,27 @@ Has hookups for these converters, but others could be added:
 
 ## Additional Possibilities
 
-* Profile a graph
+### Profile a graph
   * what ontologies are in play?
     * what versions of the ontologies?
   * can we detect if graph is syntactically valid to its ontologies? where/how it is not?
   * leverage existing tools, such as the 4 implementations of ShEx http://shexspec.github.io/shexTest/reports/#test-manifests
 
-* See and inspect RDF
+### See and inspect RDF
   * graph visualization
   * highlight particular parts
   * leverage existing tools to implement this
 
-* possibly aid Cornell with Integration / Functional / Acceptance tests the https://github.com/ld4l-labs/bib2lod
+### aid Cornell with Integration / Functional / Acceptance tests 
+  * https://github.com/ld4l-labs/bib2lod
+
+## Other Possibilities
+
+### Compare outputs of different converters
+  * too far ahead of the state of converter code?
+  * need "objective" notion of "correct"
+
+### Flesh out existing marc2rdf-validator with more complete specs
+  * specs are still a moving target?
+  * likely best approached by training ontology/metadata folks in how to write the tests 
 

@@ -16,7 +16,9 @@ Validation should always occur as close to the thing being validated as possible
 
 https://github.com/ld4l-labs/marc2rdf-validator
 
-Code base to allow validation of particulars of RDF graphs produced by various converters, starting from explicit inline MARC data in rspec test code. Grew out of the need for some kind of code tests for the marc2bibframe 1 converter.
+Code base to allow validation of particulars of RDF graphs produced by various converters, starting from explicit inline MARC data in rspec test code. 
+
+Grew out of the need for some kind of code tests for the marc2bibframe 1 converter.
 
 Ruby RSpec is used as a means of testing and validating the classes and properties of data in the produced graphs.
 

@@ -26,7 +26,7 @@ Has hookups for these converters, but others could be added:
 * Bibframe2:
   * Library of Congress marc2bibframe2 converter (https://github.com/lcnetdev/marc2bibframe2)
 *  LD4L-Labs Biblioteko (http://biblioteko.org/) 
-* * (https://github.com/ld4l-labs/bib2lod)
+   * (https://github.com/ld4l-labs/bib2lod)
 * Bibframe1:
   * Library of Congress marc2bibframe converter (https://github.com/lcnetdev/marc2bibframe)
 
